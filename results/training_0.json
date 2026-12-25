@@ -1,0 +1,182 @@
+[
+ {
+  "iteration": 20,
+  "each_other": 14.668199999999999,
+  "car_against_solved": 26.4236,
+  "runner_against_solved": 9.1205
+ },
+ {
+  "iteration": 40,
+  "each_other": 25.738000000000003,
+  "car_against_solved": 26.4236,
+  "runner_against_solved": 6.771
+ },
+ {
+  "iteration": 60,
+  "each_other": 25.950699999999998,
+  "car_against_solved": 26.4236,
+  "runner_against_solved": 6.7248
+ },
+ {
+  "iteration": 80,
+  "each_other": 26.0209,
+  "car_against_solved": 26.4236,
+  "runner_against_solved": 6.7458
+ },
+ {
+  "iteration": 100,
+  "each_other": 26.108100000000004,
+  "car_against_solved": 26.4236,
+  "runner_against_solved": 6.870699999999999
+ },
+ {
+  "iteration": 120,
+  "each_other": 26.240600000000004,
+  "car_against_solved": 26.4236,
+  "runner_against_solved": 7.0302999999999995
+ },
+ {
+  "iteration": 140,
+  "each_other": 26.371599999999997,
+  "car_against_solved": 26.4236,
+  "runner_against_solved": 7.2057
+ },
+ {
+  "iteration": 160,
+  "each_other": 26.495900000000002,
+  "car_against_solved": 11.769500000000003,
+  "runner_against_solved": 7.465800000000001
+ },
+ {
+  "iteration": 180,
+  "each_other": 7.528,
+  "car_against_solved": 11.6847,
+  "runner_against_solved": 7.882899999999999
+ },
+ {
+  "iteration": 200,
+  "each_other": 8.173799999999998,
+  "car_against_solved": 11.6393,
+  "runner_against_solved": 8.851500000000001
+ },
+ {
+  "iteration": 220,
+  "each_other": 8.7552,
+  "car_against_solved": 26.4236,
+  "runner_against_solved": 9.4476
+ },
+ {
+  "iteration": 240,
+  "each_other": 9.1402,
+  "car_against_solved": 26.4236,
+  "runner_against_solved": 9.8428
+ },
+ {
+  "iteration": 260,
+  "each_other": 9.7456,
+  "car_against_solved": 11.823699999999999,
+  "runner_against_solved": 10.2842
+ },
+ {
+  "iteration": 280,
+  "each_other": 10.115599999999999,
+  "car_against_solved": 12.053200000000002,
+  "runner_against_solved": 10.736300000000002
+ },
+ {
+  "iteration": 300,
+  "each_other": 10.5395,
+  "car_against_solved": 11.815700000000001,
+  "runner_against_solved": 10.973199999999999
+ },
+ {
+  "iteration": 320,
+  "each_other": 10.7103,
+  "car_against_solved": 26.4236,
+  "runner_against_solved": 11.073200000000002
+ },
+ {
+  "iteration": 340,
+  "each_other": 10.8694,
+  "car_against_solved": 26.4236,
+  "runner_against_solved": 11.128899999999998
+ },
+ {
+  "iteration": 360,
+  "each_other": 10.972400000000002,
+  "car_against_solved": 26.4236,
+  "runner_against_solved": 11.1687
+ },
+ {
+  "iteration": 380,
+  "each_other": 11.0442,
+  "car_against_solved": 26.4236,
+  "runner_against_solved": 11.187100000000001
+ },
+ {
+  "iteration": 400,
+  "each_other": 11.0675,
+  "car_against_solved": 26.4236,
+  "runner_against_solved": 11.196000000000002
+ },
+ {
+  "iteration": 420,
+  "each_other": 10.991100000000001,
+  "car_against_solved": 26.4236,
+  "runner_against_solved": 11.1944
+ },
+ {
+  "iteration": 440,
+  "each_other": 11.114,
+  "car_against_solved": 26.4236,
+  "runner_against_solved": 11.206700000000001
+ },
+ {
+  "iteration": 460,
+  "each_other": 11.105700000000002,
+  "car_against_solved": 26.4236,
+  "runner_against_solved": 11.2169
+ },
+ {
+  "iteration": 480,
+  "each_other": 11.064200000000001,
+  "car_against_solved": 26.4236,
+  "runner_against_solved": 11.2149
+ },
+ {
+  "iteration": 500,
+  "each_other": 10.955900000000002,
+  "car_against_solved": 26.4236,
+  "runner_against_solved": 11.2229
+ },
+ {
+  "iteration": 520,
+  "each_other": 11.029000000000002,
+  "car_against_solved": 26.4236,
+  "runner_against_solved": 11.2152
+ },
+ {
+  "iteration": 540,
+  "each_other": 11.0475,
+  "car_against_solved": 26.4236,
+  "runner_against_solved": 11.2245
+ },
+ {
+  "iteration": 560,
+  "each_other": 11.058900000000001,
+  "car_against_solved": 26.4236,
+  "runner_against_solved": 11.2192
+ },
+ {
+  "iteration": 580,
+  "each_other": 10.985999999999999,
+  "car_against_solved": 26.4236,
+  "runner_against_solved": 11.2169
+ },
+ {
+  "iteration": 600,
+  "each_other": 10.965099999999998,
+  "car_against_solved": 26.4236,
+  "runner_against_solved": 11.216399999999998
+ }
+]

@@ -1,0 +1,182 @@
+[
+ {
+  "iteration": 20,
+  "each_other": 18.555999999999997,
+  "car_against_solved": 26.4236,
+  "runner_against_solved": 6.8866
+ },
+ {
+  "iteration": 40,
+  "each_other": 25.692600000000002,
+  "car_against_solved": 26.4236,
+  "runner_against_solved": 6.513400000000001
+ },
+ {
+  "iteration": 60,
+  "each_other": 25.7623,
+  "car_against_solved": 26.4236,
+  "runner_against_solved": 6.568200000000001
+ },
+ {
+  "iteration": 80,
+  "each_other": 25.877,
+  "car_against_solved": 26.4236,
+  "runner_against_solved": 6.6391
+ },
+ {
+  "iteration": 100,
+  "each_other": 26.007499999999997,
+  "car_against_solved": 11.902000000000001,
+  "runner_against_solved": 6.783
+ },
+ {
+  "iteration": 120,
+  "each_other": 26.1371,
+  "car_against_solved": 11.859300000000001,
+  "runner_against_solved": 6.919300000000001
+ },
+ {
+  "iteration": 140,
+  "each_other": 26.313300000000005,
+  "car_against_solved": 11.831,
+  "runner_against_solved": 7.1949000000000005
+ },
+ {
+  "iteration": 160,
+  "each_other": 13.636199999999999,
+  "car_against_solved": 11.776,
+  "runner_against_solved": 7.5325
+ },
+ {
+  "iteration": 180,
+  "each_other": 7.7298,
+  "car_against_solved": 11.757399999999997,
+  "runner_against_solved": 8.271600000000001
+ },
+ {
+  "iteration": 200,
+  "each_other": 8.365,
+  "car_against_solved": 11.891599999999999,
+  "runner_against_solved": 9.0008
+ },
+ {
+  "iteration": 220,
+  "each_other": 8.8789,
+  "car_against_solved": 11.9126,
+  "runner_against_solved": 9.4781
+ },
+ {
+  "iteration": 240,
+  "each_other": 9.296800000000001,
+  "car_against_solved": 11.8322,
+  "runner_against_solved": 9.849200000000002
+ },
+ {
+  "iteration": 260,
+  "each_other": 9.5926,
+  "car_against_solved": 12.238,
+  "runner_against_solved": 10.201
+ },
+ {
+  "iteration": 280,
+  "each_other": 10.020199999999999,
+  "car_against_solved": 11.9069,
+  "runner_against_solved": 10.5092
+ },
+ {
+  "iteration": 300,
+  "each_other": 10.3069,
+  "car_against_solved": 11.939499999999999,
+  "runner_against_solved": 10.7629
+ },
+ {
+  "iteration": 320,
+  "each_other": 10.531600000000001,
+  "car_against_solved": 12.1219,
+  "runner_against_solved": 11.0299
+ },
+ {
+  "iteration": 340,
+  "each_other": 10.786100000000001,
+  "car_against_solved": 12.016300000000001,
+  "runner_against_solved": 11.165700000000001
+ },
+ {
+  "iteration": 360,
+  "each_other": 10.9048,
+  "car_against_solved": 12.171700000000001,
+  "runner_against_solved": 11.153300000000002
+ },
+ {
+  "iteration": 380,
+  "each_other": 10.8959,
+  "car_against_solved": 12.3958,
+  "runner_against_solved": 11.165300000000002
+ },
+ {
+  "iteration": 400,
+  "each_other": 11.0648,
+  "car_against_solved": 12.275400000000001,
+  "runner_against_solved": 11.1521
+ },
+ {
+  "iteration": 420,
+  "each_other": 11.128499999999999,
+  "car_against_solved": 12.2762,
+  "runner_against_solved": 11.1611
+ },
+ {
+  "iteration": 440,
+  "each_other": 11.0966,
+  "car_against_solved": 12.422400000000003,
+  "runner_against_solved": 11.1491
+ },
+ {
+  "iteration": 460,
+  "each_other": 10.955700000000002,
+  "car_against_solved": 26.4236,
+  "runner_against_solved": 11.146700000000001
+ },
+ {
+  "iteration": 480,
+  "each_other": 11.0965,
+  "car_against_solved": 12.690299999999997,
+  "runner_against_solved": 11.148400000000002
+ },
+ {
+  "iteration": 500,
+  "each_other": 11.0898,
+  "car_against_solved": 25.9038,
+  "runner_against_solved": 11.1547
+ },
+ {
+  "iteration": 520,
+  "each_other": 11.117899999999999,
+  "car_against_solved": 26.4236,
+  "runner_against_solved": 11.1807
+ },
+ {
+  "iteration": 540,
+  "each_other": 11.062800000000003,
+  "car_against_solved": 26.4236,
+  "runner_against_solved": 11.1802
+ },
+ {
+  "iteration": 560,
+  "each_other": 11.1137,
+  "car_against_solved": 26.4236,
+  "runner_against_solved": 11.183800000000002
+ },
+ {
+  "iteration": 580,
+  "each_other": 11.104299999999999,
+  "car_against_solved": 26.4236,
+  "runner_against_solved": 11.189200000000001
+ },
+ {
+  "iteration": 600,
+  "each_other": 11.014000000000001,
+  "car_against_solved": 26.4236,
+  "runner_against_solved": 11.213600000000001
+ }
+]

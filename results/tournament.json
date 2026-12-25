@@ -1,0 +1,393 @@
+{
+ "value": 12.05068267174769,
+ "games": [
+  {
+   "kind": "against car",
+   "name": "Chase directly",
+   "opponent": "",
+   "mean": 28.0544,
+   "escapes": 0.65
+  },
+  {
+   "kind": "against car",
+   "name": "Make room first",
+   "opponent": "",
+   "mean": 30.8317,
+   "escapes": 0.5325
+  },
+  {
+   "kind": "against car",
+   "name": "Solved",
+   "opponent": "",
+   "mean": 11.37815,
+   "escapes": 0.0
+  },
+  {
+   "kind": "against car",
+   "name": "Learned 0",
+   "opponent": "",
+   "mean": 27.986899999999995,
+   "escapes": 0.6475
+  },
+  {
+   "kind": "against car",
+   "name": "Learned 1",
+   "opponent": "",
+   "mean": 28.103849999999998,
+   "escapes": 0.65
+  },
+  {
+   "kind": "against car",
+   "name": "Learned 2",
+   "opponent": "",
+   "mean": 27.986899999999995,
+   "escapes": 0.6475
+  },
+  {
+   "kind": "against runner",
+   "name": "Run away",
+   "opponent": "",
+   "mean": 6.5779000000000005,
+   "escapes": 0.0
+  },
+  {
+   "kind": "against runner",
+   "name": "Sidestep",
+   "opponent": "",
+   "mean": 5.67135,
+   "escapes": 0.0
+  },
+  {
+   "kind": "against runner",
+   "name": "Solved",
+   "opponent": "",
+   "mean": 8.28905,
+   "escapes": 0.0
+  },
+  {
+   "kind": "against runner",
+   "name": "Learned 0",
+   "opponent": "",
+   "mean": 7.7446,
+   "escapes": 0.0
+  },
+  {
+   "kind": "against runner",
+   "name": "Learned 1",
+   "opponent": "",
+   "mean": 7.99625,
+   "escapes": 0.0
+  },
+  {
+   "kind": "against runner",
+   "name": "Learned 2",
+   "opponent": "",
+   "mean": 7.849750000000001,
+   "escapes": 0.0
+  },
+  {
+   "kind": "game",
+   "name": "Chase directly",
+   "opponent": "Run away",
+   "mean": 6.600250000000001,
+   "escapes": 0.0
+  },
+  {
+   "kind": "game",
+   "name": "Chase directly",
+   "opponent": "Sidestep",
+   "mean": 8.5686,
+   "escapes": 0.0725
+  },
+  {
+   "kind": "game",
+   "name": "Chase directly",
+   "opponent": "Solved",
+   "mean": 27.315699999999996,
+   "escapes": 0.6225
+  },
+  {
+   "kind": "game",
+   "name": "Chase directly",
+   "opponent": "Learned 0",
+   "mean": 23.773649999999996,
+   "escapes": 0.51
+  },
+  {
+   "kind": "game",
+   "name": "Chase directly",
+   "opponent": "Learned 1",
+   "mean": 24.6034,
+   "escapes": 0.535
+  },
+  {
+   "kind": "game",
+   "name": "Chase directly",
+   "opponent": "Learned 2",
+   "mean": 23.57155,
+   "escapes": 0.5025
+  },
+  {
+   "kind": "game",
+   "name": "Make room first",
+   "opponent": "Run away",
+   "mean": 8.0044,
+   "escapes": 0.0
+  },
+  {
+   "kind": "game",
+   "name": "Make room first",
+   "opponent": "Sidestep",
+   "mean": 7.734249999999999,
+   "escapes": 0.0
+  },
+  {
+   "kind": "game",
+   "name": "Make room first",
+   "opponent": "Solved",
+   "mean": 28.164949999999997,
+   "escapes": 0.645
+  },
+  {
+   "kind": "game",
+   "name": "Make room first",
+   "opponent": "Learned 0",
+   "mean": 10.423850000000002,
+   "escapes": 0.0
+  },
+  {
+   "kind": "game",
+   "name": "Make room first",
+   "opponent": "Learned 1",
+   "mean": 11.155750000000003,
+   "escapes": 0.01
+  },
+  {
+   "kind": "game",
+   "name": "Make room first",
+   "opponent": "Learned 2",
+   "mean": 10.512199999999998,
+   "escapes": 0.005
+  },
+  {
+   "kind": "game",
+   "name": "Solved",
+   "opponent": "Run away",
+   "mean": 10.3215,
+   "escapes": 0.0
+  },
+  {
+   "kind": "game",
+   "name": "Solved",
+   "opponent": "Sidestep",
+   "mean": 9.22785,
+   "escapes": 0.0
+  },
+  {
+   "kind": "game",
+   "name": "Solved",
+   "opponent": "Solved",
+   "mean": 11.519400000000001,
+   "escapes": 0.0
+  },
+  {
+   "kind": "game",
+   "name": "Solved",
+   "opponent": "Learned 0",
+   "mean": 11.49595,
+   "escapes": 0.0
+  },
+  {
+   "kind": "game",
+   "name": "Solved",
+   "opponent": "Learned 1",
+   "mean": 11.4652,
+   "escapes": 0.0
+  },
+  {
+   "kind": "game",
+   "name": "Solved",
+   "opponent": "Learned 2",
+   "mean": 11.50455,
+   "escapes": 0.0
+  },
+  {
+   "kind": "game",
+   "name": "Learned 0",
+   "opponent": "Run away",
+   "mean": 9.8663,
+   "escapes": 0.0
+  },
+  {
+   "kind": "game",
+   "name": "Learned 0",
+   "opponent": "Sidestep",
+   "mean": 8.86435,
+   "escapes": 0.0
+  },
+  {
+   "kind": "game",
+   "name": "Learned 0",
+   "opponent": "Solved",
+   "mean": 27.412349999999996,
+   "escapes": 0.625
+  },
+  {
+   "kind": "game",
+   "name": "Learned 0",
+   "opponent": "Learned 0",
+   "mean": 11.2983,
+   "escapes": 0.0
+  },
+  {
+   "kind": "game",
+   "name": "Learned 0",
+   "opponent": "Learned 1",
+   "mean": 11.286950000000001,
+   "escapes": 0.0
+  },
+  {
+   "kind": "game",
+   "name": "Learned 0",
+   "opponent": "Learned 2",
+   "mean": 11.310250000000002,
+   "escapes": 0.0
+  },
+  {
+   "kind": "game",
+   "name": "Learned 1",
+   "opponent": "Run away",
+   "mean": 10.12645,
+   "escapes": 0.0
+  },
+  {
+   "kind": "game",
+   "name": "Learned 1",
+   "opponent": "Sidestep",
+   "mean": 9.0249,
+   "escapes": 0.0
+  },
+  {
+   "kind": "game",
+   "name": "Learned 1",
+   "opponent": "Solved",
+   "mean": 27.412300000000002,
+   "escapes": 0.625
+  },
+  {
+   "kind": "game",
+   "name": "Learned 1",
+   "opponent": "Learned 0",
+   "mean": 11.438699999999999,
+   "escapes": 0.0
+  },
+  {
+   "kind": "game",
+   "name": "Learned 1",
+   "opponent": "Learned 1",
+   "mean": 11.41815,
+   "escapes": 0.0
+  },
+  {
+   "kind": "game",
+   "name": "Learned 1",
+   "opponent": "Learned 2",
+   "mean": 11.4168,
+   "escapes": 0.0
+  },
+  {
+   "kind": "game",
+   "name": "Learned 2",
+   "opponent": "Run away",
+   "mean": 9.81315,
+   "escapes": 0.0
+  },
+  {
+   "kind": "game",
+   "name": "Learned 2",
+   "opponent": "Sidestep",
+   "mean": 8.7773,
+   "escapes": 0.0
+  },
+  {
+   "kind": "game",
+   "name": "Learned 2",
+   "opponent": "Solved",
+   "mean": 27.412349999999996,
+   "escapes": 0.625
+  },
+  {
+   "kind": "game",
+   "name": "Learned 2",
+   "opponent": "Learned 0",
+   "mean": 11.273050000000003,
+   "escapes": 0.0
+  },
+  {
+   "kind": "game",
+   "name": "Learned 2",
+   "opponent": "Learned 1",
+   "mean": 11.25965,
+   "escapes": 0.0
+  },
+  {
+   "kind": "game",
+   "name": "Learned 2",
+   "opponent": "Learned 2",
+   "mean": 11.26995,
+   "escapes": 0.0
+  }
+ ],
+ "worst_case_car": {
+  "Chase directly": {
+   "mean": 28.0544,
+   "escapes": 0.65
+  },
+  "Make room first": {
+   "mean": 30.8317,
+   "escapes": 0.5325
+  },
+  "Solved": {
+   "mean": 11.519400000000001,
+   "escapes": 0.0
+  },
+  "Learned 0": {
+   "mean": 27.986899999999995,
+   "escapes": 0.6475
+  },
+  "Learned 1": {
+   "mean": 28.103849999999998,
+   "escapes": 0.65
+  },
+  "Learned 2": {
+   "mean": 27.986899999999995,
+   "escapes": 0.6475
+  }
+ },
+ "worst_case_runner": {
+  "Run away": {
+   "mean": 6.5779000000000005,
+   "escapes": 0.0
+  },
+  "Sidestep": {
+   "mean": 5.67135,
+   "escapes": 0.0
+  },
+  "Solved": {
+   "mean": 8.28905,
+   "escapes": 0.0
+  },
+  "Learned 0": {
+   "mean": 7.7446,
+   "escapes": 0.0
+  },
+  "Learned 1": {
+   "mean": 7.99625,
+   "escapes": 0.0
+  },
+  "Learned 2": {
+   "mean": 7.849750000000001,
+   "escapes": 0.0
+  }
+ }
+}

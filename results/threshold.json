@@ -1,0 +1,86 @@
+[
+ {
+  "runner_speed": 0.5,
+  "capture_over_needed": 0.7,
+  "horizon": 200.0,
+  "free": 1.0,
+  "median_time_where_caught": null
+ },
+ {
+  "runner_speed": 0.5,
+  "capture_over_needed": 0.85,
+  "horizon": 200.0,
+  "free": 0.9875,
+  "median_time_where_caught": 189.3816989205101
+ },
+ {
+  "runner_speed": 0.5,
+  "capture_over_needed": 1.0,
+  "horizon": 200.0,
+  "free": 0.0,
+  "median_time_where_caught": 156.32543536054126
+ },
+ {
+  "runner_speed": 0.5,
+  "capture_over_needed": 1.15,
+  "horizon": 200.0,
+  "free": 0.0,
+  "median_time_where_caught": 80.08716737139349
+ },
+ {
+  "runner_speed": 0.5,
+  "capture_over_needed": 1.3,
+  "horizon": 200.0,
+  "free": 0.0,
+  "median_time_where_caught": 55.045651686904975
+ },
+ {
+  "runner_speed": 0.5,
+  "capture_over_needed": 2.0,
+  "horizon": 200.0,
+  "free": 0.0,
+  "median_time_where_caught": 14.886403819649642
+ },
+ {
+  "runner_speed": 0.7,
+  "capture_over_needed": 0.7,
+  "horizon": 200.0,
+  "free": 1.0,
+  "median_time_where_caught": null
+ },
+ {
+  "runner_speed": 0.7,
+  "capture_over_needed": 0.85,
+  "horizon": 200.0,
+  "free": 1.0,
+  "median_time_where_caught": null
+ },
+ {
+  "runner_speed": 0.7,
+  "capture_over_needed": 1.0,
+  "horizon": 200.0,
+  "free": 0.965,
+  "median_time_where_caught": 188.37518088422405
+ },
+ {
+  "runner_speed": 0.7,
+  "capture_over_needed": 1.15,
+  "horizon": 200.0,
+  "free": 0.0,
+  "median_time_where_caught": 142.21351356870446
+ },
+ {
+  "runner_speed": 0.7,
+  "capture_over_needed": 1.3,
+  "horizon": 200.0,
+  "free": 0.0,
+  "median_time_where_caught": 49.5614512180977
+ },
+ {
+  "runner_speed": 0.7,
+  "capture_over_needed": 2.0,
+  "horizon": 200.0,
+  "free": 0.0,
+  "median_time_where_caught": 28.140523213848486
+ }
+]
