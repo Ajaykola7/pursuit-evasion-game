@@ -97,7 +97,7 @@ def main():
         for side in ("top", "right"):
             axes.spines[side].set_visible(False)
     (ROOT / "docs").mkdir(exist_ok=True)
-    figure.savefig(ROOT / "docs/game.png")
+    figure.savefig(ROOT / "docs/game.png", metadata={"Software": None})
 
 
 if __name__ == "__main__":
